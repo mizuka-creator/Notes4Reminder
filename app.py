@@ -57,7 +57,7 @@ if st.session_state.timer_running and st.session_state.timer_end_ts is not None:
     else:
         st.session_state.timer_remaining = sisa
 
-st.title("💾 Catatan & Timer Anti-Hilang Saat Refresh")
+st.title("📝Notes4Reminder --!⏰")
 
 col1, col2 = st.columns(2)
 
